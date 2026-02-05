@@ -1,0 +1,74 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+button {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.buttons-wrapper {
+  display: flex;
+  gap: 10px;
+}
+
+img {
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.img_item {
+  border-radius: 10px;
+}
+
+.show-btn {
+  border: 0;
+  background-color: transparent;
+  display: inline-block;
+  text-decoration: underline;
+}
+.title {
+  text-align: center;
+  color: red;
+}
+
+.btn {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.title_info {
+  display: flex;
+  justify-content: center;
+}
+
+.reload {
+  left: 50%;
+  position: relative;
+
+  border: none;
+  background-color: aqua;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.reload:hover {
+  background-color: blue;
+}
+
+.gallery_item {
+  display: flex;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.title_text {
+  display: flex;
+  justify-content: center;
+}
